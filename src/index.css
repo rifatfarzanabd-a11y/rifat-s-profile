@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #142B45;
+  --color-teal-accent: #168C89;
+  --color-warm-ivory: #F8F7F2;
+  --color-soft-grey: #E9EDF0;
+  --color-muted-gold: #C6A66B;
+
+  --color-primary: #142B45;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #EAF1FF;
+  --color-on-primary-container: #031C36;
+
+  --color-secondary: #006A67;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #E0F4F3;
+  --color-on-secondary-container: #00201F;
+
+  --color-tertiary: #745A27;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FFEFD7;
+  --color-on-tertiary-container: #261900;
+
+  --color-surface: #F8F7F2;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #EDF1F4;
+  --color-surface-container: #E9EDF0;
+  --color-surface-container-high: #DFE3E6;
+
+  --color-on-surface: #142B45;
+  --color-on-surface-variant: #43474D;
+  --color-outline: #74777E;
+  --color-outline-variant: #C4C6CE;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #142B45 !important;
+  }
+  section {
+    border-color: #d4d6dc !important;
+    break-inside: avoid;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+}
